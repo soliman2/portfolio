@@ -601,7 +601,7 @@ const DesignSystemsCaseStudy: React.FC<DesignSystemsCaseStudyProps> = ({ onBack 
                     <p className="text-xl text-white/90 mb-12 font-light">
                         I build scalable, documented systems that grow with your product — from startup to 12M+ users.
                     </p>
-                    <a href="mailto:hello@solimanshaban.com" className="inline-flex items-center px-8 py-4 bg-white text-[#7C3AED] font-bold rounded-full shadow-lg hover:bg-slate-50 hover:-translate-y-1 transition-all">
+                    <a href="mailto:soliman.shaban7@gmail.com" className="inline-flex items-center px-8 py-4 bg-white text-[#7C3AED] font-bold rounded-full shadow-lg hover:bg-slate-50 hover:-translate-y-1 transition-all">
                         Let's Talk <ArrowRight className="ml-2 w-5 h-5" />
                     </a>
                 </div>

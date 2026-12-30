@@ -13,6 +13,18 @@ import {
     ExternalLink
 } from 'lucide-react';
 
+const CONTACT_EMAIL = 'soliman.shaban7@gmail.com';
+
+// The site has no backend, so the form opens the visitor's email app with the message filled in.
+const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    const field = (key: string) => String(data.get(key) ?? '').trim();
+    const subject = `${field('subject')} - ${field('name')}`;
+    const body = `${field('message')}\r\n\r\n${field('name')}\r\n${field('email')}`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+};
+
 const Contact: React.FC = () => {
     const fadeUp = {
         hidden: { opacity: 0, y: 20 },
@@ -233,11 +245,15 @@ const Contact: React.FC = () => {
                             variants={fadeUp}
                             className="bg-white"
                         >
-                            <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+                            <form className="space-y-6" onSubmit={handleSubmit}>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                     <div className="space-y-2">
                                         <input
                                             type="text"
+                                            name="name"
+                                            aria-label="Your name"
+                                            autoComplete="name"
+                                            required
                                             placeholder="Your name"
                                             className="w-full h-[56px] px-6 rounded-[16px] border border-[#E5E7EB] bg-slate-50/50 text-[16px] focus:outline-none focus:border-[#4169E1] focus:ring-4 focus:ring-[#4169E1]/5 transition-all outline-none"
                                         />
@@ -245,6 +261,10 @@ const Contact: React.FC = () => {
                                     <div className="space-y-2">
                                         <input
                                             type="email"
+                                            name="email"
+                                            aria-label="Your email"
+                                            autoComplete="email"
+                                            required
                                             placeholder="your@email.com"
                                             className="w-full h-[56px] px-6 rounded-[16px] border border-[#E5E7EB] bg-slate-50/50 text-[16px] focus:outline-none focus:border-[#4169E1] focus:ring-4 focus:ring-[#4169E1]/5 transition-all outline-none"
                                         />
@@ -252,9 +272,13 @@ const Contact: React.FC = () => {
                                 </div>
                                 <div className="space-y-2">
                                     <select
+                                        name="subject"
+                                        aria-label="Subject"
+                                        defaultValue=""
+                                        required
                                         className="w-full h-[56px] px-6 rounded-[16px] border border-[#E5E7EB] bg-slate-50/50 text-[16px] text-[#6B7280] focus:outline-none focus:border-[#4169E1] focus:ring-4 focus:ring-[#4169E1]/5 transition-all appearance-none outline-none"
                                     >
-                                        <option value="" disabled selected>Select a subject</option>
+                                        <option value="" disabled>Select a subject</option>
                                         <option value="Job Opportunity">Job Opportunity</option>
                                         <option value="Freelance Project">Freelance Project</option>
                                         <option value="Collaboration">Collaboration</option>
@@ -265,6 +289,9 @@ const Contact: React.FC = () => {
                                 </div>
                                 <div className="space-y-2">
                                     <textarea
+                                        name="message"
+                                        aria-label="Your message"
+                                        required
                                         placeholder="Tell me about what you're working on..."
                                         rows={5}
                                         className="w-full p-6 rounded-[16px] border border-[#E5E7EB] bg-slate-50/50 text-[16px] focus:outline-none focus:border-[#4169E1] focus:ring-4 focus:ring-[#4169E1]/5 transition-all resize-none outline-none"

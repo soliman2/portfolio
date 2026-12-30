@@ -40,7 +40,7 @@ const Footer: React.FC = () => {
           transition={{ delay: 0.2 }}
           className="text-base md:text-xl text-slate-400 mb-6 md:mb-10 max-w-2xl mx-auto leading-relaxed"
         >
-          Currently open to Principal/Staff Designer opportunities at Big Tech and Saudi Government digital transformation initiatives.
+          Open to senior and principal product design roles in the UAE and GCC.
         </motion.p>
 
         {/* Recognition Badge */}
@@ -62,7 +62,7 @@ const Footer: React.FC = () => {
           transition={{ delay: 0.3 }}
           className="flex flex-col sm:flex-row justify-center items-center gap-4"
         >
-          <a href="mailto:hello@solimanshaban.com" className="w-full md:w-auto inline-flex justify-center items-center px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-bold font-display transition-all shadow-lg shadow-blue-900/50 hover:-translate-y-0.5">
+          <a href="mailto:soliman.shaban7@gmail.com" className="w-full md:w-auto inline-flex justify-center items-center px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-bold font-display transition-all shadow-lg shadow-blue-900/50 hover:-translate-y-0.5">
             <Mail className="mr-2 h-5 w-5" />
             Email Me
           </a>
