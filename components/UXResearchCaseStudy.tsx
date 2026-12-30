@@ -49,13 +49,13 @@ const UXResearchCaseStudy: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                             Building the UX Research Practice at RTA Dubai
                         </h1>
                         <p className="text-[18px] md:text-[22px] text-[#6B7280] font-medium leading-relaxed max-w-3xl mb-12">
-                            From zero protocols to 50+ moderated sessions, unmoderated testing, and storytelling-based executive reports that drive strategic decisions across 8 government products.
+                            From zero protocols to 30+ moderated sessions, unmoderated testing, and storytelling-based executive reports that drive strategic decisions across 8 government products.
                         </p>
 
                         {/* Metrics Row */}
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 py-10 border-y border-slate-200 mb-12">
                             {[
-                                { value: "50+", label: "Usability Sessions" },
+                                { value: "30+", label: "Usability Sessions" },
                                 { value: "8", label: "Products Tested" },
                                 { value: "12M+", label: "Users Impacted" },
                                 { value: "30+", label: "Executive Reports" }
@@ -79,7 +79,7 @@ const UXResearchCaseStudy: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                             </div>
                             <div className="flex flex-col gap-1">
                                 <span className="font-bold text-slate-400 uppercase tracking-widest text-[10px]">Duration</span>
-                                <span className="text-slate-700 font-medium">2022 – Present</span>
+                                <span className="text-slate-700 font-medium">2022 – 2026</span>
                             </div>
                             <div className="flex flex-col gap-1">
                                 <span className="font-bold text-slate-400 uppercase tracking-widest text-[10px]">Tools</span>
@@ -265,14 +265,14 @@ const UXResearchCaseStudy: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                     {/* Products Grid */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                         {[
-                            { name: "RTA Dubai App", type: "Mobile App", sessions: "12 sessions" },
-                            { name: "S'hail Mobility", type: "Mobile App", sessions: "8 sessions" },
-                            { name: "Portal Services", type: "Web", sessions: "10 sessions" },
-                            { name: "Tarasul", type: "Enterprise Web", sessions: "5 sessions" },
-                            { name: "RTA Intranet", type: "Enterprise Web", sessions: "4 sessions" },
-                            { name: "DG Dashboard", type: "Exec Dashboard", sessions: "3 sessions" },
-                            { name: "Happiness Meter", type: "Kiosk UI", sessions: "4 sessions" },
-                            { name: "Licensing Back-office", type: "Enterprise Web", sessions: "6 sessions" }
+                            { name: "RTA Dubai App", type: "Mobile App" },
+                            { name: "S'hail Mobility", type: "Mobile App" },
+                            { name: "Portal Services", type: "Web" },
+                            { name: "Tarasul", type: "Enterprise Web" },
+                            { name: "RTA Intranet", type: "Enterprise Web" },
+                            { name: "DG Dashboard", type: "Exec Dashboard" },
+                            { name: "Happiness Meter", type: "Kiosk UI" },
+                            { name: "Licensing Back-office", type: "Enterprise Web" }
                         ].map((prod, i) => (
                             <motion.div
                                 key={i}
@@ -284,11 +284,7 @@ const UXResearchCaseStudy: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                                 className="p-6 bg-white border border-slate-200 rounded-2xl hover:border-[#4169E1] transition-colors group shadow-sm"
                             >
                                 <h4 className="font-bold text-[#1A1D23] mb-1 group-hover:text-[#4169E1] transition-colors">{prod.name}</h4>
-                                <div className="text-[12px] font-bold text-slate-400 uppercase tracking-widest mb-3">{prod.type}</div>
-                                <div className="flex items-center gap-2 text-[14px] text-slate-500 font-medium">
-                                    <Users className="w-4 h-4 text-slate-300" />
-                                    {prod.sessions}
-                                </div>
+                                <div className="text-[12px] font-bold text-slate-400 uppercase tracking-widest">{prod.type}</div>
                             </motion.div>
                         ))}
                     </div>
@@ -479,7 +475,7 @@ const UXResearchCaseStudy: React.FC<{ onBack: () => void }> = ({ onBack }) => {
 
                         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 mb-16">
                             {[
-                                { val: "50+", label: "Sessions conducted across 8 products" },
+                                { val: "30+", label: "Moderated usability sessions" },
                                 { val: "30+", label: "Storytelling reports delivered to leadership" },
                                 { val: "12M+", label: "Users impacted through improvement" },
                                 { val: "85%", label: "Avg task success rate achieved" }

@@ -26,7 +26,7 @@ export const HERO_SKILL_CARDS = [
     title: 'AI Projects',
     screenshot: 'AI Urban Tool',
     stat1: '3 AI Tools',
-    stat2: '93% Faster',
+    stat2: '5 days to 8 hours',
     bgColor: 'bg-slate-900',
   },
   {
@@ -56,9 +56,9 @@ export const HERO_TAGLINES = [
 
 export const IMPACT_STATS_ROW_1: Stat[] = [
   { value: "12M+", label: "Users Served" },
-  { value: "8+", label: "Years Experience" },
+  { value: "9+", label: "Years Experience" },
   { value: "5+", label: "Design Systems" },
-  { value: "50+", label: "Usability Sessions" }
+  { value: "30+", label: "Usability Sessions" }
 ];
 
 export const IMPACT_STATS_ROW_2: Stat[] = [
@@ -110,7 +110,7 @@ export const EXPERTISE_CARDS: ExpertiseCard[] = [
     stats: ["30+ Usability sessions led", "6+ Major products tested", "Executive-ready reports", "Nielsen's heuristics applied"],
     buttonText: "View Research Approach",
     imageAlt: "UX Lab Testing Session",
-    imageUrl: "/thumbnails/UX Research & Usability Lab.png"
+    imageUrl: "/thumbnails/ux-research-lab.webp"
   },
   {
     id: 5,
@@ -132,7 +132,7 @@ export const EXPERTISE_CARDS: ExpertiseCard[] = [
     stats: ["5+ Dashboard systems", "🏆 Official RTA AI Center recognition", "Executive to operational levels", "Real-time KPIs & insights"],
     buttonText: "View Dashboard Work",
     imageAlt: "Executive Dashboard Interface",
-    imageUrl: "/thumbnails/Gemini_Generated_Image_k7ize6k7ize6k7iz.png"
+    imageUrl: "/thumbnails/design-systems.webp"
   }
 ];
 
@@ -208,8 +208,8 @@ export const FEATURED_CASE_STUDIES: FeaturedCaseStudy[] = [
     headline: "AI Urban Design Tool",
     valueStatement: "First GenAI Design Lab in Dubai Government — reducing urban planning visualization from 5 days to 8 hours.",
     stats: [
-      { value: "93%", label: "FASTER", context: "Processing time reduction" },
-      { value: "5→8hrs", label: "TURNAROUND", context: "Days to hours" },
+      { value: "GenAI", label: "PRODUCT", context: "Image generation tool" },
+      { value: "5d → 8h", label: "TURNAROUND", context: "Days to hours" },
       { value: "GITEX", label: "2025", context: "Live demonstration" }
     ],
     ctaText: "View Case Study →",
@@ -249,7 +249,7 @@ export const FEATURED_CASE_STUDIES: FeaturedCaseStudy[] = [
     ctaLink: "/work/beach-locker",
     imageAlt: "Service blueprint showing beach locker journey across touchpoints",
     backgroundColor: "light",
-    imageUrl: "/thumbnails/Thumail Beach Locker Service Redesign.png"
+    imageUrl: "/thumbnails/beach-locker.webp"
   },
   {
     id: 5,
@@ -271,9 +271,9 @@ export const FEATURED_CASE_STUDIES: FeaturedCaseStudy[] = [
     id: 6,
     category: "UX RESEARCH",
     headline: "Leading UX Research at RTA Dubai",
-    valueStatement: "Built the UX research practice from scratch — 50+ usability sessions driving executive decisions across 8+ government products.",
+    valueStatement: "Built the UX research practice from scratch — 30+ usability sessions driving executive decisions across 8+ government products.",
     stats: [
-      { value: "50+", label: "Sessions", context: "Usability testing" },
+      { value: "30+", label: "Sessions", context: "Usability testing" },
       { value: "8", label: "Products", context: "Tested platforms" },
       { value: "12M+", label: "Users", context: "Total impact" }
     ],
@@ -281,8 +281,8 @@ export const FEATURED_CASE_STUDIES: FeaturedCaseStudy[] = [
     ctaLink: "/work/ux-research-rta",
     imageAlt: "Research composition with sticky notes, screenshots, and annotation markers",
     backgroundColor: "white",
-    customBadges: ["50+ Sessions", "8 Products", "12M+ Users"],
-    imageUrl: "/thumbnails/UX Research & Usability Lab.png"
+    customBadges: ["30+ Sessions", "8 Products", "12M+ Users"],
+    imageUrl: "/thumbnails/ux-research-lab.webp"
   },
 ];
 

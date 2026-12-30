@@ -35,7 +35,7 @@ const About: React.FC = () => {
           >
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6 font-display">About Me</h1>
             <p className="text-xl md:text-2xl text-slate-600 leading-relaxed max-w-3xl">
-              Senior Product Designer specializing in design systems, AI-powered experiences, and 360° government services — with 8+ years delivering digital products for 12M+ users across the Middle East.
+              Senior Product Designer specializing in design systems, AI-powered experiences, and 360° government services — with 9+ years delivering digital products for 12M+ users across the Middle East.
             </p>
           </motion.div>
         </div>
@@ -62,10 +62,10 @@ const About: React.FC = () => {
 
             <div className="space-y-6 text-[16px] text-slate-600 leading-relaxed">
               <p>
-                With 8+ years of experience across Dubai's government sector, fintech, and enterprise platforms, I've designed products and services used by over 12 million people. My work sits at the intersection of design systems, service design, and UX research — which means I don't just design screens, I design the systems and processes behind them.
+                With 9+ years of experience across Dubai's government sector, fintech, and enterprise platforms, I've designed products and services used by over 12 million people. My work sits at the intersection of design systems, service design, and UX research — which means I don't just design screens, I design the systems and processes behind them.
               </p>
               <p>
-                At RTA Dubai, I lead design for the Portal, S'hail mobility app, executive dashboards, and AI-powered tools — including the AI Urban Design Tool I designed and presented live at GITEX Dubai 2025, which reduced urban planning visualization from 5 days to 8 hours. I was officially recognized by RTA's AI & Data Science Center Director for outstanding UX contributions across 4 AI-powered products.
+                At RTA Dubai, I led design for the Portal, S'hail mobility app, executive dashboards, and AI-powered tools — including the AI Urban Design Tool I designed and presented live at GITEX Dubai 2025, which reduced urban planning visualization from 5 days to 8 hours. I was officially recognized by RTA's AI & Data Science Center Director for outstanding UX contributions across 4 AI-powered products.
               </p>
               <p>
                 Before RTA, I built design systems and redesigned payment experiences at Fawry (Egypt's largest fintech), designed ATM interfaces for Boubyan Bank, and mapped end-to-end customer journeys at Dubai Municipality aligned with Zero Bureaucracy objectives. I also teach UI/UX and design systems to 500+ designers across the MENA region through Sprints and independent workshops.
@@ -110,17 +110,17 @@ const About: React.FC = () => {
                   <div className="flex flex-wrap items-center gap-x-3 text-sm">
                     <span className="text-[#4169E1] font-semibold">Senior Product Designer · Design System Specialist · UX Research Lead</span>
                     <span className="text-slate-400 hidden sm:inline">•</span>
-                    <span className="text-[#6B7280]">Dec 2021 – Present</span>
+                    <span className="text-[#6B7280]">Dec 2021 – Dec 2026</span>
                     <span className="text-slate-400 hidden sm:inline">•</span>
                     <span className="text-[#6B7280]">Dubai, UAE</span>
                   </div>
                 </div>
                 <ul className="space-y-3">
                   {[
-                    "Designed AI Urban Tool presented at GITEX Dubai 2025 — reducing urban planning workflows from 5 days to 8 hours (93% faster)",
+                    "Designed AI Urban Tool presented at GITEX Dubai 2025 — reducing urban planning workflows from 5 days to 8 hours",
                     "Built and maintained 5+ design systems (Portal, Licensing, S'hail Mobile, DDA Shared Channels) with tokens, variables, variants, and RTL/LTR support",
                     "Designed DG Executive Dashboard for C-level leadership with AI Chat Assistant and AI Insight section for KPI anomalies",
-                    "Led 50+ moderated usability sessions and produced storytelling-based executive reports",
+                    "Led 30+ moderated usability sessions and produced storytelling-based executive reports",
                     "Designed 360° government services connecting citizen UI, corporate dashboards, and multi-role back-office platforms"
                   ].map((bullet, i) => (
                     <li key={i} className="text-[16px] text-slate-600 flex items-start gap-3">

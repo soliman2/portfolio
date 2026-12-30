@@ -217,7 +217,7 @@ const ServiceProviderCaseStudy: React.FC<ServiceProviderCaseStudyProps> = () => 
                   </div>
                   <div className="p-1">
                     <img
-                      src={`${IMG_BASE}/hero-blueprint.png`}
+                      src={`${IMG_BASE}/hero-blueprint.webp`}
                       alt="Service blueprint overview — mapping the full licensing journey"
                       className="w-full h-auto rounded-b-[14px] transform hover:scale-[1.02] transition-transform duration-700"
                     />
@@ -610,12 +610,12 @@ const ServiceProviderCaseStudy: React.FC<ServiceProviderCaseStudyProps> = () => 
             className="grid md:grid-cols-2 gap-8"
           >
             <ImageFrame
-              src={`${IMG_BASE}/backoffice-tracker.png`}
+              src={`${IMG_BASE}/backoffice-tracker-v2.webp`}
               alt="Backoffice application tracker"
               caption="The tracker view — every step, every status, every assignee visible at a glance."
             />
             <ImageFrame
-              src={`${IMG_BASE}/application-details.png`}
+              src={`${IMG_BASE}/application-details-v2.webp`}
               alt="Application details modal"
               caption="Full application details — reviewers see everything they need without switching screens."
             />
@@ -738,7 +738,7 @@ const ServiceProviderCaseStudy: React.FC<ServiceProviderCaseStudyProps> = () => 
             className="max-w-[720px] mx-auto"
           >
             <ImageFrame
-              src={`${IMG_BASE}/ux-writing-confirmation.png`}
+              src={`${IMG_BASE}/ux-writing-confirmation-v2.webp`}
               alt="UX writing — deposit verification dialog"
               caption="Deposit verification dialog — clear action text so the backoffice team knows exactly what to confirm."
             />
@@ -780,7 +780,7 @@ const ServiceProviderCaseStudy: React.FC<ServiceProviderCaseStudyProps> = () => 
               caption="Inspection complete — the applicant gets an email notification with next steps."
             />
             <ImageFrame
-              src={`${IMG_BASE}/contract-signed-success.png`}
+              src={`${IMG_BASE}/contract-signed-success-v2.webp`}
               alt="Contract signed success screen"
               caption="The finish line — contract signed, certificate ready. A moment worth celebrating."
             />

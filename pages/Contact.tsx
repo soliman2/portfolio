@@ -9,7 +9,6 @@ import {
     Clock,
     Globe,
     ArrowRight,
-    Github,
     ExternalLink
 } from 'lucide-react';
 
@@ -323,7 +322,6 @@ const Contact: React.FC = () => {
                         <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
                             {[
                                 { icon: Linkedin, url: "https://linkedin.com/in/solimanshaban", label: "LinkedIn" },
-                                { icon: Github, url: "https://github.com", label: "GitHub" }, // Placeholder as GitHub was used earlier but not specifically requested here, Behance was optional
                                 { icon: Mail, url: "mailto:soliman.shaban7@gmail.com", label: "Email" },
                                 { icon: MessageSquare, url: "https://wa.me/971502768308", label: "WhatsApp" }
                             ].map((social, i) => (

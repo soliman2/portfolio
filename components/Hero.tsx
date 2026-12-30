@@ -228,7 +228,7 @@ const Hero: React.FC = () => {
                                             <div className="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></div>
                                             <p className="text-[10px] font-bold text-blue-600 uppercase tracking-widest">Impact Highlight</p>
                                         </div>
-                                        <p className="text-sm font-bold text-slate-900 leading-tight">93% Time saved with AI in urban planning tools</p>
+                                        <p className="text-sm font-bold text-slate-900 leading-tight">Urban planning concepts: 5 days to 8 hours with AI</p>
                                     </div>
 
 
@@ -244,10 +244,10 @@ const Hero: React.FC = () => {
                             {/* Government Logos */}
                             <div className="lg:border-r border-slate-200 lg:pr-16">
                                 <p className="text-[11px] font-bold text-[#9CA3AF] uppercase tracking-[1.5px] mb-3 md:mb-6">Government Trust</p>
-                                <div className="flex items-center gap-6 md:gap-8">
-                                    <img src="/images/01.png" alt="RTA" className="h-6 md:h-8 w-auto" />
-                                    <img src="/images/02.png" alt="Dubai Municipality" className="h-6 md:h-8 w-auto" />
-                                    <img src="/images/03.png" alt="Digital Dubai" className="h-6 md:h-8 w-auto" />
+                                <div className="flex items-center gap-4 md:gap-8">
+                                    <img src="/images/01.png" alt="Dubai Municipality" className="h-5 md:h-8 w-auto" />
+                                    <img src="/images/02.png" alt="Digital Dubai" className="h-5 md:h-8 w-auto" />
+                                    <img src="/images/03.png" alt="RTA" className="h-5 md:h-8 w-auto" />
                                 </div>
                             </div>
 
@@ -266,11 +266,11 @@ const Hero: React.FC = () => {
                                             WebkitTextFillColor: 'transparent',
                                             backgroundClip: 'text'
                                         }}
-                                    >93%</span>
-                                    <span className="text-[11px] font-bold text-[#9CA3AF] uppercase tracking-wider mt-1">AI Speed</span>
+                                    >3</span>
+                                    <span className="text-[11px] font-bold text-[#9CA3AF] uppercase tracking-wider mt-1">AI Products</span>
                                 </div>
                                 <div className="flex flex-col">
-                                    <span className="text-[28px] md:text-3xl font-bold text-[#1A1D23] font-display leading-none">8+</span>
+                                    <span className="text-[28px] md:text-3xl font-bold text-[#1A1D23] font-display leading-none">9+</span>
                                     <span className="text-[11px] font-bold text-[#9CA3AF] uppercase tracking-wider mt-1">Years</span>
                                 </div>
                                 <div className="flex flex-col">

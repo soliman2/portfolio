@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-    ArrowLeft, ArrowRight, Layers, Sparkles, Trophy, Zap,
+    ArrowLeft, ArrowRight, Layers, Sparkles, Trophy,
     CheckCircle2, ChevronRight, ExternalLink, Clock, Send, Laptop, Layout,
     Palette, Type, Globe, AlertCircle, Loader2, X, ZoomIn, MessageSquare, BarChart2, TrendingUp
 } from 'lucide-react';
@@ -150,7 +150,6 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                             {/* Stat cards */}
                             <motion.div variants={fadeInUp} className="flex flex-wrap gap-3">
                                 {[
-                                    { val: '93%', label: 'Faster Workflow', Icon: Zap, color: '#4169E1' },
                                     { val: '5d → 8h', label: 'Time Reduction', Icon: Clock, color: '#7C3AED' },
                                     { val: "GITEX '25", label: 'Live Showcase', Icon: Trophy, color: '#0EA5E9' },
                                 ].map((m, i) => (
@@ -530,24 +529,21 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                                     icon: <Loader2 className="w-6 h-6 animate-spin" />,
                                     desc: 'Skeleton states and progress indicators manage expectations during the 30–45s generation window.',
                                     accent: 'bg-amber-400',
-                                    iconBg: 'bg-amber-50 text-amber-500',
-                                    previewBg: 'bg-amber-50'
+                                    iconBg: 'bg-amber-50 text-amber-500'
                                 },
                                 {
                                     title: 'Error Management',
                                     icon: <AlertCircle className="w-6 h-6" />,
                                     desc: 'Clear conversational error messages and one-click retry paths guide users when prompts fail.',
                                     accent: 'bg-red-500',
-                                    iconBg: 'bg-red-50 text-red-500',
-                                    previewBg: 'bg-red-50'
+                                    iconBg: 'bg-red-50 text-red-500'
                                 },
                                 {
                                     title: 'Success & Reveal',
                                     icon: <CheckCircle2 className="w-6 h-6" />,
                                     desc: 'High-impact transition animations celebrate the output while providing immediate next-step actions.',
                                     accent: 'bg-emerald-500',
-                                    iconBg: 'bg-emerald-50 text-emerald-500',
-                                    previewBg: 'bg-emerald-50'
+                                    iconBg: 'bg-emerald-50 text-emerald-500'
                                 }
                             ].map((card, i) => (
                                 <motion.div
@@ -564,10 +560,6 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                                         <div>
                                             <h4 className="text-[20px] font-bold text-[#1A1D23] font-display mb-2">{card.title}</h4>
                                             <p className="text-[14px] text-[#6B7280] leading-relaxed">{card.desc}</p>
-                                        </div>
-                                        {/* UI Preview Placeholder */}
-                                        <div className={`h-28 ${card.previewBg} rounded-xl border border-dashed border-slate-200 flex items-center justify-center`}>
-                                            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">UI State Preview</span>
                                         </div>
                                     </div>
                                 </motion.div>
@@ -634,8 +626,8 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                         <div className="lg:col-span-3 bg-white p-8 lg:p-10 grid grid-cols-1 sm:grid-cols-2 gap-5">
                             {[
                                 {
-                                    val: '93%', label: 'Time Saving Efficiency',
-                                    sub: 'From days to hours', accent: '#4169E1',
+                                    val: 'GITEX', label: 'Shown live in 2025',
+                                    sub: 'RTA AI Factory stand', accent: '#4169E1',
                                     icon: <TrendingUp className="w-5 h-5" />,
                                     gradient: 'from-blue-50 to-indigo-50'
                                 },
@@ -718,9 +710,8 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                                 </div>
                                 <div className="flex flex-wrap gap-3">
                                     {[
-                                        { val: '3,000+', label: 'Live Demos' },
-                                        { val: '98%', label: 'User Satisfaction' },
-                                        { val: 'Day 1', label: 'Featured Project' }
+                                        { val: 'Oct 2025', label: 'GITEX Global' },
+                                        { val: 'AI Factory', label: 'RTA stand' }
                                     ].map((s, i) => (
                                         <div key={i} className="px-4 py-3 bg-white border border-slate-200 rounded-xl shadow-sm">
                                             <div className="text-[20px] font-bold text-[#4169E1] font-display">{s.val}</div>
@@ -970,7 +961,7 @@ const CaseStudyPage: React.FC<CaseStudyPageProps> = ({ onBack }) => {
                                 Get in Touch <ArrowRight className="w-4 h-4" />
                             </button>
                             <button
-                                onClick={() => navigate('/work')}
+                                onClick={() => navigate('/')}
                                 className="w-full sm:w-auto px-8 py-4 bg-white text-[#1A1D23] border border-[#E5E7EB] rounded-full font-bold hover:bg-slate-50 transition-all flex items-center justify-center gap-2"
                             >
                                 View All Projects <ChevronRight className="w-4 h-4" />

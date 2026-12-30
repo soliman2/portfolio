@@ -74,7 +74,7 @@ const HowIWork: React.FC = () => {
       id: "03",
       icon: <ScanEye className="w-5 h-5" />,
       title: "Research-Driven",
-      description: "Leading 50+ usability sessions in RTA's UX Lab. Turning findings into executive-ready reports that drive product decisions.",
+      description: "Leading 30+ usability sessions in RTA's UX Lab. Turning findings into executive-ready reports that drive product decisions.",
       visual: (
          <div className="h-28 flex flex-col justify-end pb-1">
              <div className="flex items-end justify-between gap-2 h-20 px-1">

@@ -70,7 +70,7 @@ const FeaturedCaseStudy: React.FC<FeaturedCaseStudyProps> = ({ onViewCaseStudy }
                 {/* Stats */}
                 <div className="flex flex-wrap items-center gap-6 md:gap-8 mb-10 border-t border-slate-200 pt-8">
                     <div>
-                        <div className="text-3xl font-bold font-display text-[#4169E1] mb-1">93%</div>
+                        <div className="text-3xl font-bold font-display text-[#4169E1] mb-1">5d → 8h</div>
                         <div className="text-sm font-medium text-slate-500">Faster</div>
                     </div>
                     <div className="w-px h-10 bg-slate-200"></div>
